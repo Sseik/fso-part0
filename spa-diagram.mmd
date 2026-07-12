@@ -1,5 +1,4 @@
 sequenceDiagram
-    participant user
     participant browser
     participant server
 
@@ -26,17 +25,3 @@ sequenceDiagram
     deactivate server
 
     Note right of browser: Populates notes list
-
-    user->>browser: Enters a message and pushes the save button
-
-    Note right of browser: Adds a note to the local notes array
-    Note right of browser: Rerenders the notes list
-    Note right of browser: Clear the form inputs
-
-    browser->>server: Sends a request with form data
-    activate server
-
-    Note right of server: Adds the note to the array
-
-    server->>browser: Send a JSON file with a success message
-    deactivate server
