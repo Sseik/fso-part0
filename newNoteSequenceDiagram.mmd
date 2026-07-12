@@ -28,8 +28,9 @@ sequenceDiagram
     user->>browser: Enters a message and pushes the save button
 
     browser->>server: Sends a request with form data
+    activate server
 
     Note right of server: Adds the note to the array
 
-    activate server
     server->>browser: Redirects to notes page
+    deactivate server
